@@ -1,4 +1,5 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { Analytics } from '@vercel/analytics/react'
 import { ThemeProvider } from './context/ThemeContext'
 import Navbar from './components/navbar/Navbar'
 import Cursor from './components/ui/Cursor'
@@ -61,6 +62,7 @@ export default function App() {
             </Routes>
           </main>
         </div>
+        <Analytics />
       </BrowserRouter>
     </ThemeProvider>
   )
